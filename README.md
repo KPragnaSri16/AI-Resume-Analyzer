@@ -1,4 +1,4 @@
-# AI Resume Analyzer (Agentic AI)
+# ResumeIQ – AI ATS Intelligence Platform (Agentic AI)
 
 ## 🚀 Overview
 This project is an Agentic AI system that analyzes resumes and provides intelligent insights.
